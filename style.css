@@ -1,0 +1,326 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #102d4f;
+    --deep-navy: #0b1d39;
+    --blue: #1d5e83;
+    --teal: #287c84;
+    --gold: #f3c969;
+    --ink: #24384b;
+    --muted: #596e80;
+    --pale: #f2f7fa;
+    --light-blue: #e4eff5;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Inter", Arial, sans-serif;
+    background: var(--pale);
+    color: var(--ink);
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: inherit;
+    letter-spacing: -0.02em;
+}
+
+
+/* Main Background */
+
+.hero {
+    min-height: 650px;
+
+    background-image: url("clg.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        135deg,
+        rgba(8, 29, 57, 0.62),
+        rgba(16, 76, 105, 0.42)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+
+    text-align: center;
+    color: white;
+
+    max-width: 950px;
+    width: 100%;
+}
+
+
+/* College Logo */
+
+.college-logo {
+    width: 150px;
+    height: 150px;
+
+    object-fit: cover;
+    background: white;
+    padding: 0;
+
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+
+/* College Name */
+
+.hero h1 {
+    font-size: 30px;
+    letter-spacing: 0.3px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 21px;
+    margin-bottom: 30px;
+}
+
+
+/* Training */
+
+.training-box h3 {
+    font-size: 28px;
+    color: var(--gold);
+    margin-bottom: 10px;
+}
+
+.training-box p {
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+
+/* Session Details */
+
+.session-box {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+
+    margin-bottom: 35px;
+}
+
+.session-box h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.session-box p {
+    font-size: 16px;
+}
+
+
+/* Explore Button */
+
+.hero-button {
+    display: inline-block;
+
+    background: var(--gold);
+    color: var(--deep-navy);
+
+    text-decoration: none;
+    padding: 13px 25px;
+
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.hero-button:hover {
+    background: var(--teal);
+    color: white;
+}
+
+
+/* Department Section */
+
+.departments {
+    padding: 70px 8%;
+    text-align: center;
+    background: var(--pale);
+}
+
+.section-title {
+    font-size: 32px;
+    color: var(--navy);
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: var(--muted);
+    margin-bottom: 40px;
+}
+
+.department-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.department-card {
+    background: white;
+    padding: 35px 25px;
+
+    border-radius: 12px;
+    border-top: 4px solid var(--teal);
+
+    box-shadow: 0 5px 20px rgba(16, 45, 79, 0.09);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.department-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 24px rgba(16, 45, 79, 0.15);
+}
+
+.department-card h3 {
+    color: var(--navy);
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.department-card p {
+    line-height: 1.7;
+    color: var(--muted);
+}
+
+
+/* About Section */
+
+.about {
+    background: var(--light-blue);
+    text-align: center;
+
+    padding: 60px 10%;
+}
+
+.about h2,
+.contact h2 {
+    color: var(--navy);
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+
+    line-height: 1.8;
+    color: var(--muted);
+}
+
+
+/* Contact Section */
+
+.contact {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+}
+
+.contact p {
+    margin-bottom: 25px;
+    color: var(--muted);
+}
+
+.contact-button {
+    display: inline-block;
+
+    background: var(--navy);
+    color: white;
+
+    text-decoration: none;
+    padding: 13px 28px;
+
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.contact-button:hover {
+    background: var(--teal);
+}
+
+
+/* Footer */
+
+footer {
+    background: var(--deep-navy);
+    color: white;
+
+    text-align: center;
+    padding: 25px 15px;
+
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 600px;
+    }
+
+    .hero h1 {
+        font-size: 23px;
+    }
+
+    .hero h2 {
+        font-size: 18px;
+    }
+
+    .training-box h3 {
+        font-size: 22px;
+    }
+
+    .session-box {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .department-container {
+        grid-template-columns: 1fr;
+    }
+
+    .departments {
+        padding: 50px 7%;
+    }
+
+    .section-title {
+        font-size: 27px;
+    }
+}
